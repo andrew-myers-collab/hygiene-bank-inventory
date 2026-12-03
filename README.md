@@ -1,5 +1,7 @@
 # hygiene-bank-inventory
 
+[![ci](https://github.com/andrew-myers-collab/hygiene-bank-inventory/actions/workflows/ci.yml/badge.svg)](https://github.com/andrew-myers-collab/hygiene-bank-inventory/actions/workflows/ci.yml)
+
 A hygiene bank gives out diapers and personal care items. It often runs out of one size while another size sits on the shelf. This tool keeps stock by item and size, applies the visit limits, and prints a low-stock report that says what to ask donors for. Volunteers at the distribution table can use it without technical help. It uses only the Python standard library (`sqlite3`).
 
 ## Quick start
